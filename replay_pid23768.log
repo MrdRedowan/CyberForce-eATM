@@ -1,0 +1,2 @@
+4 26 javax/swing/JPasswordField methods 0
+compile java/util/ArrayList indexOfRange (Ljava/lang/Object;II)I -1 4 inline 3 0 -1 0 java/util/ArrayList indexOfRange (Ljava/lang/Object;II)I 1 54 0 java/lang/String equals (Ljava/lang/Object;)Z 1 54 0 java/lang/Object equals (Ljava/lang/Object;)Z

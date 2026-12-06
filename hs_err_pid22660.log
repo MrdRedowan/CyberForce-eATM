@@ -1,0 +1,272 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 335544320 bytes. Error detail: G1 virtual space
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   This process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Zero Based Compressed Oops mode in which the Java heap is
+#     placed in the first 32GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 32GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (os_windows.cpp:3554), pid=22660, tid=22728
+#
+# JRE version:  (25.0.1+8) (build )
+# Java VM: OpenJDK 64-Bit Server VM (25.0.1+8-LTS, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Dfile.encoding=UTF-8 --module-path=C:\Users\MRD Redowan-SysAdmin\OneDrive\Documents\NetBeansProjects\CyberForce eATM\build\classes cyberforce.eatm.Login
+
+Host: Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz, 4 cores, 19G,  Windows 10 , 64 bit Build 19041 (10.0.19041.1)
+Time: Thu Feb  5 06:27:08 2026 Bangladesh Standard Time elapsed time: 0.015782 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000002c4c665f4f0):  JavaThread "Unknown thread" [_thread_in_vm, id=22728, stack(0x000000e3f4700000,0x000000e3f4800000) (1024K)]
+
+Stack: [0x000000e3f4700000,0x000000e3f4800000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x7a8379]  (no source info available)
+V  [jvm.dll+0x7729fd]  (no source info available)
+V  [jvm.dll+0x9f57b3]  (no source info available)
+V  [jvm.dll+0x9f7da1]  (no source info available)
+V  [jvm.dll+0x9f84a3]  (no source info available)
+V  [jvm.dll+0x2fcd26]  (no source info available)
+V  [jvm.dll+0x7a45a5]  (no source info available)
+V  [jvm.dll+0x797a07]  (no source info available)
+V  [jvm.dll+0x3f4cb8]  (no source info available)
+V  [jvm.dll+0x3fcbf6]  (no source info available)
+V  [jvm.dll+0x3e938e]  (no source info available)
+V  [jvm.dll+0x3e9648]  (no source info available)
+V  [jvm.dll+0x3c0b15]  (no source info available)
+V  [jvm.dll+0x3c179e]  (no source info available)
+V  [jvm.dll+0x9bbc74]  (no source info available)
+V  [jvm.dll+0x459892]  (no source info available)
+V  [jvm.dll+0x99faa2]  (no source info available)
+V  [jvm.dll+0x4fa061]  (no source info available)
+V  [jvm.dll+0x4fb951]  (no source info available)
+C  [jli.dll+0x53fa]  (no source info available)
+C  [ucrtbase.dll+0x21542]  (no source info available)
+C  [KERNEL32.DLL+0x16fd4]  (no source info available)
+C  [ntdll.dll+0x4cf31]  (no source info available)
+
+Lock stack of current Java thread (top to bottom):
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ffb39a1df88, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+Total: 0
+
+Other Threads:
+  0x000002c4c66a1af0 WorkerThread "GC Thread#0"                     [id=22812, stack(0x000000e3f4800000,0x000000e3f4900000) (1024K)]
+  0x000002c4c66b3a00 ConcurrentGCThread "G1 Main Marker"            [id=22816, stack(0x000000e3f4900000,0x000000e3f4a00000) (1024K)]
+  0x000002c4c66b5010 WorkerThread "G1 Conc#0"                       [id=22820, stack(0x000000e3f4a00000,0x000000e3f4b00000) (1024K)]
+
+[error occurred during error reporting (printing all threads), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffb3904538a]
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x00007ffb39aa64e8] Heap_lock - owner thread: 0x000002c4c665f4f0
+
+Heap address: 0x00000006c1c00000, size: 5092 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+UseCompressedClassPointers 1, UseCompactObjectHeaders 0
+Narrow klass pointer bits 32, Max shift 3
+Narrow klass base: 0xffffffffffffffff, Narrow klass shift: -1
+Encoding Range: [0xffffffffffffffff - 0x000000007fffffff), (2147483648 bytes)
+Klass Range:    [0x0000000000000000 - 0x0000000000000000), (0 bytes)
+Klass ID Range:  [4294967295 - 0) (1)
+No protection zone.
+
+GC Precious Log:
+ CardTable entry size: 512
+ Card Set container configuration: InlinePtr #cards 4 size 8 Array Of Cards #cards 32 size 80 Howl #buckets 8 coarsen threshold 7372 Howl Bitmap #cards 1024 size 144 coarsen threshold 921 Card regions per heap region 1 cards per card region 8192
+
+Heap:
+ garbage-first heap   total reserved 5214208K, committed 0K, used 0K [0x00000006c1c00000, 0x0000000800000000)
+  region size 4096K, 0 young (0K), 0 survivors (0K)
+
+Heap Regions: E=young(eden), S=young(survivor), O=old, HS=humongous(starts), HC=humongous(continues), CS=collection set, F=free, TAMS=top-at-mark-start, PB=parsable bottom
+
+Card table byte_map: [0x000002c4deaf0000,0x000002c4df4f0000] _byte_map_base: 0x000002c4db4e2000
+
+Marking Bits: (CMBitMap*) 0x000002c4c66a3090
+ Bits: [0x000002c4df4f0000, 0x000002c4e4480000)
+
+GC Heap Usage History (0 events):
+No events
+
+Metaspace Usage History (0 events):
+No events
+
+Dll operation events (1 events):
+Event: 0.010 Loaded shared library C:\Program Files\Apache NetBeans\jdk\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff748070000 - 0x00007ff74807e000 	C:\Program Files\Apache NetBeans\jdk\bin\java.exe
+0x00007ffb84f70000 - 0x00007ffb85164000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffb83b60000 - 0x00007ffb83c1d000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffb82c80000 - 0x00007ffb82f47000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffb7ffd0000 - 0x00007ffb80060000 	C:\WINDOWS\SYSTEM32\apphelp.dll
+0x00007ffb82820000 - 0x00007ffb82920000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffb6f630000 - 0x00007ffb6f646000 	C:\Program Files\Apache NetBeans\jdk\bin\jli.dll
+0x00007ffb833c0000 - 0x00007ffb83560000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffb82ba0000 - 0x00007ffb82bc2000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffb72980000 - 0x00007ffb7299e000 	C:\Program Files\Apache NetBeans\jdk\bin\VCRUNTIME140.dll
+0x00007ffb84a40000 - 0x00007ffb84a6a000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffb82710000 - 0x00007ffb8281a000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffb82920000 - 0x00007ffb829bd000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffb71e00000 - 0x00007ffb7209a000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.1_none_b555e41d4684ddec\COMCTL32.dll
+0x00007ffb843e0000 - 0x00007ffb8447e000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffb83270000 - 0x00007ffb832a0000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffb6aa50000 - 0x00007ffb6ab42000 	C:\Program Files\Windhawk\Engine\1.7.3\64\windhawk.dll
+0x00007ffb84860000 - 0x00007ffb8490a000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffb83650000 - 0x00007ffb836eb000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffb82fd0000 - 0x00007ffb830f3000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffb65990000 - 0x00007ffb659ba000 	C:\ProgramData\Windhawk\Engine\Mods\64\explorer-details-better-file-sizes_1.5_950234.dll
+0x00007ffb84910000 - 0x00007ffb84a3b000 	C:\WINDOWS\System32\ole32.dll
+0x00007ffb84b50000 - 0x00007ffb84ea4000 	C:\WINDOWS\System32\combase.dll
+0x00007ffb83570000 - 0x00007ffb83645000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffb83ca0000 - 0x00007ffb843d1000 	C:\WINDOWS\System32\SHELL32.dll
+0x00007ffb69990000 - 0x00007ffb69b39000 	C:\ProgramData\Windhawk\Engine\Mods\64\libc++.whl
+0x00007ffb7e2d0000 - 0x00007ffb7e3c5000 	C:\WINDOWS\SYSTEM32\PROPSYS.dll
+0x00007ffb69920000 - 0x00007ffb6995a000 	C:\ProgramData\Windhawk\Engine\Mods\64\libunwind.whl
+0x00007ffb72ae0000 - 0x00007ffb72afa000 	C:\ProgramData\Windhawk\Engine\Mods\64\dark-menus_1.4.2_629531.dll
+0x00007ffb80120000 - 0x00007ffb801bf000 	C:\WINDOWS\SYSTEM32\UxTheme.dll
+0x00007ffb69810000 - 0x00007ffb69839000 	C:\ProgramData\Windhawk\Engine\Mods\64\slick-window-arrangement_1.0.2_471438.dll
+0x00007ffb802f0000 - 0x00007ffb8031e000 	C:\WINDOWS\SYSTEM32\dwmapi.dll
+0x00007ffb831c0000 - 0x00007ffb8326e000 	C:\WINDOWS\System32\shcore.dll
+0x00007ffb72970000 - 0x00007ffb7297c000 	C:\Program Files\Apache NetBeans\jdk\bin\vcruntime140_1.dll
+0x00007ffb6f590000 - 0x00007ffb6f61d000 	C:\Program Files\Apache NetBeans\jdk\bin\msvcp140.dll
+0x00007ffb38c70000 - 0x00007ffb39b96000 	C:\Program Files\Apache NetBeans\jdk\bin\server\jvm.dll
+0x00007ffb83c20000 - 0x00007ffb83c8b000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffb70890000 - 0x00007ffb708b7000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffb82470000 - 0x00007ffb824bb000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007ffb761c0000 - 0x00007ffb761ca000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffb82450000 - 0x00007ffb82462000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007ffb805e0000 - 0x00007ffb805f3000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffb70100000 - 0x00007ffb7010a000 	C:\Program Files\Apache NetBeans\jdk\bin\jimage.dll
+0x00007ffb6d420000 - 0x00007ffb6d604000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffb6d0e0000 - 0x00007ffb6d10c000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffb829c0000 - 0x00007ffb82a3f000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ffb71730000 - 0x00007ffb7174e000 	C:\Program Files\Apache NetBeans\jdk\bin\java.dll
+
+JVMTI agents: none
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Apache NetBeans\jdk\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.1_none_b555e41d4684ddec;C:\Program Files\Windhawk\Engine\1.7.3\64;C:\ProgramData\Windhawk\Engine\Mods\64;C:\Program Files\Apache NetBeans\jdk\bin\server
+
+VM Arguments:
+jvm_args: -Dfile.encoding=UTF-8 --module-path=C:\Users\MRD Redowan-SysAdmin\OneDrive\Documents\NetBeansProjects\CyberForce eATM\build\classes 
+java_command: cyberforce.eatm.Login
+java_class_path (initial): C:\Users\MRD Redowan-SysAdmin\OneDrive\Documents\NetBeansProjects\CyberForce eATM\build\classes
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 3                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 1                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 4                                         {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 4194304                                   {product} {ergonomic}
+   size_t InitialHeapSize                          = 335544320                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MarkStackSizeMax                         = 536870912                                 {product} {ergonomic}
+   size_t MaxHeapSize                              = 5339348992                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 4194304                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5832704                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122945536                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122880000                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 5339348992                             {manageable} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Release file:
+<release file has not been read>
+Environment Variables:
+PATH=C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\Tailscale\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\MRD Redowan-SysAdmin\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\MRD Redowan-SysAdmin\AppData\Local\Programs\Python\Python313\;C:\Users\MRD Redowan-SysAdmin\AppData\Local\Microsoft\WindowsApps;C:\Users\MRD Redowan-SysAdmin\AppData\Local\Programs\Microsoft VS Code Insiders\bin;C:\msys64\ucrt64\bin;C:\Users\MRD Redowan-SysAdmin\AppData\Local\GitHubDesktop\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin
+USERNAME=MRD Redowan-SysAdmin
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 78 Stepping 3, GenuineIntel
+TMP=C:\Users\MRD Redowan-SysAdmin\AppData\Local\Temp
+TEMP=C:\Users\MRD Redowan-SysAdmin\AppData\Local\Temp
+
+
+
+
+Compilation memory statistics disabled.
+
+Periodic native trim disabled
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 10 , 64 bit Build 19041 (10.0.19041.1)
+OS uptime: 2 days 3:51 hours
+Hyper-V role detected
+
+CPU: total 4 (initial active 4) (2 cores per cpu, 2 threads per core) family 6 model 78 stepping 3 microcode 0xf0, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, rtm, adx, fma, vzeroupper, clflush, clflushopt, hv, rdtscp, f16c
+Processor Information for the first 4 processors :
+  Max Mhz: 2496, Current Mhz: 2396, Mhz Limit: 2396
+
+Memory: 4k page, system-wide physical 20352M (4594M free)
+TotalPageFile size 29287M (AvailPageFile size 185M)
+current process WorkingSet (physical memory assigned to process): 14M, peak: 14M
+current process commit charge ("private bytes"): 53M, peak: 373M
+
+vm_info: OpenJDK 64-Bit Server VM (25.0.1+8-LTS) for windows-amd64 JRE (25.0.1+8-LTS), built on 2025-10-21T00:00:00Z with unknown MS VC++:1942
+
+END.
